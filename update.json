@@ -1,6 +1,6 @@
-{
-  "version": "1.0.14.0",
-  "layout": "versioned-v1",
-  "url": "https://raw.githubusercontent.com/minhhoang140800/MusicPlus-Releases/main/packages/MusicPlus-1.0.14-compact-windows-x64.zip",
-  "sha256": "90fc5258c3c3746bfc2aba443fdb2527b12d973ac4269fd592998a0eeac23747"
+﻿{
+    "version":  "1.0.15.0",
+    "layout":  "versioned-v1",
+    "url":  "https://raw.githubusercontent.com/minhhoang140800/MusicPlus-Releases/main/packages/MusicPlus-1.0.15-compact-windows-x64.zip",
+    "sha256":  "939e6971b6d2dd0b574023d8a400c906eff53cbb3176b816b9777413e961cc54"
 }
